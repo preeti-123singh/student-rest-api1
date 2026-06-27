@@ -1,0 +1,47 @@
+# Student REST API
+
+## Objective
+This project is a simple RESTful API developed using Spring Boot as part of a Java internship task.
+
+## Technologies Used
+- Java 21
+- Spring Boot
+- Maven
+- REST API
+
+## Features
+- Get all students
+- Get student by ID
+- Add a new student
+- Update student details
+- Delete a student
+
+## API Endpoints
+
+| Method | Endpoint |
+|---------|----------|
+| GET | /students |
+| GET | /students/{id} |
+| POST | /students |
+| PUT | /students/{id} |
+| DELETE | /students/{id} |
+
+## How to Run
+
+1. Clone the repository.
+2. Open in VS Code.
+3. Run:
+
+```bash
+mvn spring-boot:run
+```
+
+4. Open:
+
+```
+http://localhost:8080/students
+```
+
+## Author
+
+Preeti Singh
